@@ -23,10 +23,6 @@ min_language_version: '2'
 comments:
   - https://github.com/calebstewart/CVE-2021-1675
 options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
   - name: DriverName
     description: 'The name of the new printer driver to add (default: "Totally Not
       Malicious")'

@@ -30,10 +30,6 @@ comments:
   - https://github.com/FuzzySecurity/PSKernel-Primitives/tree/master/Sample-Exploits/MS16-135
   - https://security.googleblog.com/2016/10/disclosing-vulnerabilities-to-protect.html
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: Listener
     description: Listener to use.
     required: true

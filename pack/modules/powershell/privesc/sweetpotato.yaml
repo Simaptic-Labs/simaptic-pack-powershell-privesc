@@ -26,10 +26,6 @@ min_language_version: '5'
 comments:
   - https://github.com/CCob/SweetPotato
 options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
   - name: Binary
     description: 'Full path to the process to spawn. Default: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe'
     required: false

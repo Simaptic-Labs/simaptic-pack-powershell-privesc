@@ -28,10 +28,6 @@ comments:
   - https://googleprojectzero.blogspot.co.uk/2016/03/exploiting-leaked-thread-handle.html
   - https://github.com/FuzzySecurity/PowerShell-Suite/blob/master/Invoke-MS16-032.ps1
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: Listener
     description: Listener to use.
     required: true

@@ -36,10 +36,6 @@ min_language_version: '2'
 comments:
   - https://raw.githubusercontent.com/enigma0x3/Misc-PowerShell-Stuff/master/Invoke-TokenDuplication.ps1
 options:
-  - name: Agent
-    description: Agent to elevate from.
-    required: true
-    value: ''
   - name: Stager
     description: Path of the hosted stager. It must be a PowerShell script (such
       as multi/launcher output), since it is run with IEX; a .bat stager will not

@@ -26,10 +26,6 @@ min_language_version: '5'
 comments:
   - https://github.com/BC-SECURITY/Invoke-PrintDemon
 options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
   - name: LauncherCode
     description: Base64 launcher code
     required: true

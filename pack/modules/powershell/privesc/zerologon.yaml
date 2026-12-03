@@ -25,10 +25,6 @@ min_language_version: '5'
 comments:
   - https://github.com/BC-SECURITY/Invoke-ZeroLogon
 options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
   - name: fqdn
     description: Fully Qualified Domain Name
     required: true

@@ -29,10 +29,6 @@ comments:
   - http://blog.cobaltstrike.com/2014/04/02/what-happens-when-i-type-getsystem/
   - http://clymb3r.wordpress.com/2013/11/03/powershell-and-token-impersonation/
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: Technique
     description: Technique to use, 'NamedPipe' for service named pipe impersonation
       or 'Token' for adjust token privs.
