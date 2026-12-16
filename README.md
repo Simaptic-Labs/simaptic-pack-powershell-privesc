@@ -1,4 +1,4 @@
-# empire-pack-powershell-privesc
+# simaptic-pack-powershell-privesc
 
 PowerShell privilege escalation modules (non-PowerUp)
 

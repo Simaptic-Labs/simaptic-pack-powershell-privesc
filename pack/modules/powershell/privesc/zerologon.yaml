@@ -23,7 +23,7 @@ opsec_safe: false
 language: powershell
 min_language_version: '5'
 comments:
-  - https://github.com/BC-SECURITY/Invoke-ZeroLogon
+  - https://github.com/Simaptic-Labs/Invoke-ZeroLogon
 options:
   - name: fqdn
     description: Fully Qualified Domain Name

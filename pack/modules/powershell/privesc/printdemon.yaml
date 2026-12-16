@@ -24,7 +24,7 @@ opsec_safe: false
 language: powershell
 min_language_version: '5'
 comments:
-  - https://github.com/BC-SECURITY/Invoke-PrintDemon
+  - https://github.com/Simaptic-Labs/Invoke-PrintDemon
 options:
   - name: LauncherCode
     description: Base64 launcher code
